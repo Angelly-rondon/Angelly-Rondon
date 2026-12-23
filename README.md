@@ -1,4 +1,4 @@
-### Bem vindo ao meu perfil! 🛡️
+### Bem vindo ao meu perfil! 💻
 
 <!--
 *Angelly-rondon/Angelly-Rondon* is a ✨ special ✨ repository because its README.md (this file) appears on your GitHub profile.
@@ -16,11 +16,9 @@ Here are some ideas to get you started:
 -->
 
 Olá! Me chamo Angelly e atuo na área de Tecnologia da Informação com foco em Quality Assurance. Tenho experiência em validação de aplicações web e mobile, investigação de falhas, análise de dados e documentação técnica.
+Tenho interesse em entender como sistemas se comportam, identificar causas de problemas e analisar evidências para resolução de incidentes.
 
-Atualmente estou em transição para a área de Segurança da Informação, cursando pós-graduação e desenvolvendo estudos voltados a SOC, Blue Team e investigação de incidentes.
-  Tenho interesse em entender como sistemas se comportam, identificar causas de problemas e analisar evidências para resolução de incidentes.
-
-💻 Aqui você encontrará projetos acadêmicos e estudos em evolução na área de tecnologia e segurança.
+💻 Aqui você encontrará projetos acadêmicos e estudos em evolução na área de Qualidade e Segurança.
 
 🔗 Mais sobre minha experiência profissional no LinkedIn abaixo.
 <div>
